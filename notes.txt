@@ -1,0 +1,3 @@
+Git commands I learned:
+- git init
+- git status
