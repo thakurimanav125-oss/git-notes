@@ -1,3 +1,5 @@
 Git commands I learned:
 - git init
 - git status
+
+I learned git add and git commit today.
