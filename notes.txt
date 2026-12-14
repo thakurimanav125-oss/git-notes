@@ -3,3 +3,7 @@ Git commands I learned:
 - git status
 
 I learned git add and git commit today.
+
+Branches I learned:
+- git switch -c
+- git branch
